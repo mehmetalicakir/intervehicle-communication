@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-08 20:39:20.656476 by randomTrips.py v1_19_0+0000-baa66a0f3
+<configuration>
+    <net-file value="grid.net.xml"/>
+    <output-trip-file value="grid_d2.arr.rou.xml.trips.xml"/>
+    <route-file value="grid_d2.arr.rou.xml"/>
+    <prefix value="a2_"/>
+    <trip-attributes value="departSpeed=&quot;max&quot; departLane=&quot;best&quot;"/>
+    <seed value="202"/>
+    <min-distance value="800.0"/>
+    <begin value="1.0"/>
+    <end value="112.0"/>
+    <period value="20.0"/>
+</configuration>
+-->
+
+<!-- generated on 2026-12-08 20:39:20 by Eclipse SUMO duarouter Version 1.19.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="grid.net.xml"/>
+        <route-files value="grid_d2.arr.rou.xml.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="grid_d2.arr.rou.xml"/>
+        <alternatives-output value="NUL"/>
+    </output>
+
+    <time>
+        <begin value="1.0"/>
+        <end value="112.0"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vehicle id="a2_0" depart="1.00" departLane="best" departSpeed="max">
+        <route edges="F8G8 G8H8 H8H7 H7H6 H6H5 H5I5 I5I6"/>
+    </vehicle>
+    <vehicle id="a2_1" depart="21.00" departLane="best" departSpeed="max">
+        <route edges="D7E7 E7F7 F7G7 G7H7 H7H6 H6H5 H5H4 H4H3"/>
+    </vehicle>
+    <vehicle id="a2_2" depart="41.00" departLane="best" departSpeed="max">
+        <route edges="A3B3 B3C3 C3D3 D3E3 E3E4 E4E5 E5E6 E6E7"/>
+    </vehicle>
+    <vehicle id="a2_3" depart="61.00" departLane="best" departSpeed="max">
+        <route edges="B8C8 C8D8 D8E8 E8E7 E7E6 E6E5 E5E4 E4D4"/>
+    </vehicle>
+    <vehicle id="a2_4" depart="81.00" departLane="best" departSpeed="max">
+        <route edges="D0D1 D1D2 D2D3 D3C3 C3B3 B3A3"/>
+    </vehicle>
+    <vehicle id="a2_5" depart="101.00" departLane="best" departSpeed="max">
+        <route edges="G2G1 G1F1 F1E1 E1D1 D1C1 C1B1 B1A1 A1A2 A2A3 A3B3"/>
+    </vehicle>
+</routes>

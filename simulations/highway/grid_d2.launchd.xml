@@ -1,0 +1,7 @@
+<launch>
+    <copy file="grid.net.xml"/>
+    <copy file="grid.poly.xml"/>
+    <copy file="grid_d2.init.rou.xml"/>
+    <copy file="grid_d2.arr.rou.xml"/>
+    <copy file="grid_d2.sumo.cfg" type="config"/>
+</launch>

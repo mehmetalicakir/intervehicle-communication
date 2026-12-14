@@ -1,0 +1,7 @@
+<launch>
+    <copy file="lux.net.xml"/>
+    <copy file="lux.poly.xml"/>
+    <copy file="lux_d8.init.rou.xml"/>
+    <copy file="lux_d8.arr.rou.xml"/>
+    <copy file="lux_d8.sumo.cfg" type="config"/>
+</launch>

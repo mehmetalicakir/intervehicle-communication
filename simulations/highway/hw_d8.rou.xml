@@ -1,0 +1,9 @@
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" maxSpeed="36.11" speedFactor="normc(1,0.1,0.2,2)"/>
+    <route id="rAB" edges="AB"/>
+    <route id="rBA" edges="BA"/>
+    <flow id="preAB" type="car" route="rAB" begin="0" end="1" number="40" departPos="random_free" departLane="random" departSpeed="max"/>
+    <flow id="preBA" type="car" route="rBA" begin="0" end="1" number="40" departPos="random_free" departLane="random" departSpeed="max"/>
+    <flow id="inAB" type="car" route="rAB" begin="1" end="1000" vehsPerHour="984" departLane="random" departSpeed="max"/>
+    <flow id="inBA" type="car" route="rBA" begin="1" end="1000" vehsPerHour="984" departLane="random" departSpeed="max"/>
+</routes>

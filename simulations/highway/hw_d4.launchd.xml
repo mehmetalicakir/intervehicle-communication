@@ -1,0 +1,5 @@
+<launch>
+    <copy file="hw.net.xml"/>
+    <copy file="hw_d4.rou.xml"/>
+    <copy file="hw_d4.sumo.cfg" type="config"/>
+</launch>

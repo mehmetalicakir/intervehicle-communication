@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-08 20:39:34.018057 by randomTrips.py v1_19_0+0000-baa66a0f3
+<configuration>
+    <net-file value="lux.net.xml"/>
+    <output-trip-file value="lux_d4.arr.rou.xml.trips.xml"/>
+    <route-file value="lux_d4.arr.rou.xml"/>
+    <prefix value="a4_"/>
+    <trip-attributes value="departSpeed=&quot;max&quot; departLane=&quot;best&quot;"/>
+    <seed value="204"/>
+    <min-distance value="800.0"/>
+    <begin value="1.0"/>
+    <end value="112.0"/>
+    <period value="20.0"/>
+</configuration>
+-->
+
+<!-- generated on 2026-12-08 20:39:34 by Eclipse SUMO duarouter Version 1.19.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="lux.net.xml"/>
+        <route-files value="lux_d4.arr.rou.xml.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="lux_d4.arr.rou.xml"/>
+        <alternatives-output value="NUL"/>
+    </output>
+
+    <time>
+        <begin value="1.0"/>
+        <end value="112.0"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vehicle id="a4_0" depart="1.00" departLane="best" departSpeed="max">
+        <route edges="-30694#1 -32820#0 -32820#1 --30528#24 --30528#23 --30528#22 --30528#21 -31272#0 -31272#1 -31272#2 -31272#3 -31272#4 -31272#5 -31272#6 --30892#16 --30892#15"/>
+    </vehicle>
+    <vehicle id="a4_1" depart="21.00" departLane="best" departSpeed="max">
+        <route edges="-30364#2 --32696#0 -30694#4 -30310#0 -30310#1 -30310#2 -30310#3 --30528#25 --30528#24 --30528#23 --30528#22 --30528#21 -31272#0 --30950 -30552 -32618#2 -32618#3 -32618#4 -32618#5 --30348#2 --30348#1 --32358"/>
+    </vehicle>
+    <vehicle id="a4_2" depart="41.00" departLane="best" departSpeed="max">
+        <route edges="-31230#3 -31230#4 -31230#5 -32410#0 -31890 -32132 --30456 --31788 -32468#3 -32468#4 -32468#5 -32468#6 -32468#7 -32382#0 --31818#23 --31818#22 -30694#0 -30694#1 -30694#2 -30694#3 -30694#4 -30310#0 -30310#1 --30960"/>
+    </vehicle>
+    <vehicle id="a4_3" depart="61.00" departLane="best" departSpeed="max">
+        <route edges="--30528#30 --30528#29 --30528#28 --30528#27 --30528#26 --30528#25 --30528#24 --30528#23 --30528#22 -31142"/>
+    </vehicle>
+    <vehicle id="a4_4" depart="81.00" departLane="best" departSpeed="max">
+        <route edges="-32964#11 --31890 --32410#0 -30528#16 -30528#17 -30528#18 -30528#19 -30528#20 -31272#0 --30950 -30552 --32618#1 --32618#0 --31066#2 --31066#1 --31066#0 -32914#1 -32914#2 -32874#0 -32874#1 -32874#2 -32332#1"/>
+    </vehicle>
+    <vehicle id="a4_5" depart="101.00" departLane="best" departSpeed="max">
+        <route edges="-31946#2 -30628#2 --31196#2 --31196#1 --31196#0 --32948#1 --32948#0 -32964#0 -32964#1 -32964#2 --30902#7 --30902#6"/>
+    </vehicle>
+</routes>

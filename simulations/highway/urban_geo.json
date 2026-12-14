@@ -1,0 +1,119 @@
+{
+ "grid": {
+  "convBoundary": [
+   0.0,
+   0.0,
+   2000.0,
+   2000.0
+  ],
+  "streetKm": 67.9,
+  "src": [
+   275.0,
+   1775.0
+  ],
+  "attK": [
+   1025.0,
+   1025.0
+  ],
+  "attB": [
+   900.0,
+   1026.6
+  ],
+  "srcSumo": [
+   250.0,
+   250.0
+  ],
+  "attKSumo": [
+   1000.0,
+   1000.0
+  ],
+  "attBSumo": [
+   875.0,
+   998.4
+  ],
+  "farDist": 1360.7,
+  "traffic": {
+   "2": {
+    "target": 136,
+    "mean": 140.3,
+    "maxWaiting": 0,
+    "arrivalRate": 0.05
+   },
+   "4": {
+    "target": 272,
+    "mean": 273.6,
+    "maxWaiting": 0,
+    "arrivalRate": 0.05
+   },
+   "8": {
+    "target": 543,
+    "mean": 543.7,
+    "maxWaiting": 1,
+    "arrivalRate": 0.05
+   }
+  }
+ },
+ "lux": {
+  "convBoundary": [
+   6035.21,
+   4144.26,
+   8562.98,
+   6648.35
+  ],
+  "streetKm": 87.1,
+  "src": [
+   468.1,
+   2038.4
+  ],
+  "attK": [
+   1331.3,
+   1155.9
+  ],
+  "attB": [
+   1219.4,
+   1096.3
+  ],
+  "srcSumo": [
+   6478.31,
+   4634.98
+  ],
+  "attKSumo": [
+   7341.51,
+   5517.44
+  ],
+  "attBSumo": [
+   7229.589459087366,
+   5577.018801558539
+  ],
+  "farDist": 1534.4,
+  "traffic": {
+   "2": {
+    "target": 174,
+    "mean": 171.9,
+    "maxWaiting": 0,
+    "arrivalRate": 0.05
+   },
+   "4": {
+    "target": 348,
+    "mean": 340.7,
+    "maxWaiting": 1,
+    "arrivalRate": 0.05
+   },
+   "8": {
+    "target": 697,
+    "mean": 672.2,
+    "maxWaiting": 1,
+    "arrivalRate": 0.05
+   }
+  },
+  "src2": [
+   464.4,
+   732.3
+  ],
+  "src2Sumo": [
+   6474.61,
+   5941.05
+  ],
+  "farDist2": 1264.9
+ }
+}
